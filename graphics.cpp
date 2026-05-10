@@ -1,20 +1,4 @@
-/*
- * MediCore Hospital Management System - SFML 3.1.0 GUI
- *
- * HOW TO COMPILE (SFML 3.1.0):
- *   g++ khubaib.cpp -o medicore_gui -lsfml-graphics -lsfml-window -lsfml-system -std=c++17
- *
- * NOTE:
- *   - Place this file in the SAME folder as abdullah.cpp
- *   - abdullah.cpp must NOT define main() when included here.
- *     Add this at the TOP of abdullah.cpp:
- *
- *       #ifndef ABDULLAH_BACKEND_ONLY
- *       int main() { ... your original main ... }
- *       #endif
- *
- *   - Compile khubaib.cpp ONLY (it #includes abdullah.cpp with the guard).
- */
+
 
  // ── FIX: define guard BEFORE including abdullah.cpp so its main() is excluded ──
 #define ABDULLAH_BACKEND_ONLY
@@ -27,7 +11,7 @@
 #include <SFML/Graphics.hpp>
 #include <SFML/Window.hpp>
 #include <SFML/System.hpp>
-#include "abdullah.cpp"   // Reuse all backend logic (main() excluded via guard)
+#include "main code.cpp"   // Reuse all backend logic (main() excluded via guard)
 
 #include <string>
 #include <vector>
